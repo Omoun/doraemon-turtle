@@ -54,7 +54,7 @@ Blessing qi miaoke — 2515250107 / python course design
 
 Drawing logic adapted from an open `turtle` Doraemon script (credited in
 
-the source to `Blessing`). Doraemon is a character created by Fujiko Fujio;
+the source to `Staceigh`). Doraemon is a character created by Fujiko Fujio;
 
 this is a non-commercial educational exercise.
 
